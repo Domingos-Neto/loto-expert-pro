@@ -103,7 +103,7 @@ export function Desdobramento() {
       setGerando(false);
 
       const cobertura = ((1 - uncovered.size / targetSubsets.length) * 100).toFixed(1);
-      toast.success(`Desdobramento gerado: ${jogos.length} jogos com ${cobertura}% de cobertura para ${garantiaNum} acertos!`);
+      toast.success(`Desdobramento gerado: ${jogos.length} jogos com ${cobertura}% de cobertura para ${garantiaNum} acertos, caso as dezenas sorteadas estejam entre as escolhidas.`);
     }, 100);
   }, [selecionadas, garantia]);
 
@@ -132,7 +132,7 @@ export function Desdobramento() {
             Desdobramento / Fechamento
           </h2>
           <p className="text-sm text-muted-foreground">
-            Escolha 16-22 dezenas e gere jogos com cobertura garantida
+            Escolha 16-22 dezenas e gere jogos que cobrem combinações. A cobertura só vale se as dezenas sorteadas estiverem entre as escolhidas; não garante prêmio
           </p>
         </div>
       </div>
@@ -176,9 +176,9 @@ export function Desdobramento() {
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="14">Garantia de 14 acertos</SelectItem>
-                <SelectItem value="13">Garantia de 13 acertos</SelectItem>
-                <SelectItem value="12">Garantia de 12 acertos</SelectItem>
+                <SelectItem value="14">Cobertura de 14 acertos</SelectItem>
+                <SelectItem value="13">Cobertura de 13 acertos</SelectItem>
+                <SelectItem value="12">Cobertura de 12 acertos</SelectItem>
               </SelectContent>
             </Select>
             <Button
