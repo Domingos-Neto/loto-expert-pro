@@ -197,7 +197,7 @@ function MobileSidebar({ activeTab, onTabChange }: SidebarProps) {
                     LOTO EXPERT
                   </h1>
                   <span className="text-xs text-muted-foreground whitespace-nowrap">
-                    Pro V12 • Senior Edition
+                    Pro
                   </span>
                 </div>
               </div>
@@ -252,7 +252,7 @@ function DesktopSidebar({ activeTab, onTabChange }: SidebarProps) {
                   LOTO EXPERT
                 </h1>
                 <span className="text-xs text-muted-foreground whitespace-nowrap">
-                  Pro V12 • Senior Edition
+                  Pro
                 </span>
               </motion.div>
             )}
