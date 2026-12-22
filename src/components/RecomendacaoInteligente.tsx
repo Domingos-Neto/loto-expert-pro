@@ -2,7 +2,7 @@ import { useState, useMemo, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Sparkles, Rocket, TrendingUp, Repeat, Target, Shield, Zap, Brain, ChevronDown, ChevronUp, Save, Check } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
-import { generateId } from '@/lib/lotofacil-utils';
+import { generateId, rotuloAderencia } from '@/lib/lotofacil-utils';
 import { adicionarRecomendacao } from '@/lib/recomendacoes-storage';
 import type { JogoGerado } from '@/types/lotofacil';
 import { Button } from '@/components/ui/button';
@@ -194,7 +194,7 @@ export function RecomendacaoInteligente({ temperatura, resultados, atrasos, cicl
       setSavedId(novoJogo.id);
       toast({
         title: '✅ Jogo salvo!',
-        description: `Score ${score.total}/100 — disponível em "Gerador → Jogos Salvos".`,
+        description: `Índice ${score.total}/100 — disponível em "Gerador → Jogos Salvos".`,
       });
     } catch (e) {
       toast({ title: 'Erro ao salvar', description: 'Não foi possível salvar o jogo.', variant: 'destructive' });
@@ -226,9 +226,9 @@ export function RecomendacaoInteligente({ temperatura, resultados, atrasos, cicl
             </div>
             {score && (
               <div className={`flex flex-col items-center px-3 py-1.5 rounded-xl border ${scoreBg}`}>
-                <span className="text-[10px] text-muted-foreground">Score</span>
+                <span className="text-[10px] text-muted-foreground">Índice</span>
                 <span className={`text-xl font-black font-mono ${scoreColor}`}>{score.total}%</span>
-                <Badge variant="outline" className={`text-[9px] ${scoreColor} border-current`}>{score.label}</Badge>
+                <Badge variant="outline" className={`text-[9px] ${scoreColor} border-current`}>{rotuloAderencia(score.label)}</Badge>
               </div>
             )}
           </div>
@@ -251,7 +251,7 @@ export function RecomendacaoInteligente({ temperatura, resultados, atrasos, cicl
             ) : (
               <span className="flex items-center gap-2">
                 <Rocket className="w-5 h-5" />
-                🚀 GERAR MELHOR JOGO AGORA
+                🚀 GERAR JOGO AGORA
               </span>
             )}
           </Button>
@@ -303,7 +303,7 @@ export function RecomendacaoInteligente({ temperatura, resultados, atrasos, cicl
                                 <span className={i === 0 ? 'text-accent font-semibold' : 'text-foreground'}>{e.nome}</span>
                               </span>
                               <span className="flex items-center gap-2 text-muted-foreground">
-                                <span>score ⌀ {e.mediaScore.toFixed(1)}</span>
+                                <span>índice ⌀ {e.mediaScore.toFixed(1)}</span>
                                 <Badge variant="outline" className="text-[9px] h-4">máx {e.melhorAcerto}</Badge>
                               </span>
                             </div>

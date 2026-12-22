@@ -172,14 +172,14 @@ export function PainelGeracao({
                 ) : (
                   <ArrowDownWideNarrow className="w-4 h-4 mr-2" />
                 )}
-                {isGeneratingLote ? `Gerando... ${loteProgress}%` : 'Gerar e Ordenar por Score'}
+                {isGeneratingLote ? `Gerando... ${loteProgress}%` : 'Gerar e Ordenar por Índice'}
               </Button>
             </div>
             {isGeneratingLote && (
               <Progress value={loteProgress} className="h-1.5 mt-2" />
             )}
             <p className="text-[11px] text-muted-foreground mt-2">
-              Gera N jogos automaticamente e ordena do maior para o menor score de confiança
+              Gera N jogos automaticamente e ordena do maior para o menor índice de aderência aos filtros
             </p>
           </CardContent>
         </Card>

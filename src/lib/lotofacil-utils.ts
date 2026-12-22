@@ -823,3 +823,18 @@ export function getStatusClass(
   if (value >= min && value <= max) return 'normal';
   return 'out-of-range';
 }
+
+
+/**
+ * Texto exibido para o nível do índice. O índice mede o quanto o jogo segue os
+ * filtros estatísticos escolhidos; NÃO indica chance de ganhar (o sorteio é aleatório).
+ */
+export function rotuloAderencia(label: string | undefined | null): string {
+  switch (label) {
+    case 'Excelente': return 'Muito alinhado';
+    case 'Bom': return 'Alinhado';
+    case 'Regular': return 'Parcialmente alinhado';
+    case 'Fraco': return 'Pouco alinhado';
+    default: return label ?? '-';
+  }
+}

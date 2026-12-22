@@ -5,6 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { LotoBall } from '@/components/LotoBall';
 import { cn } from '@/lib/utils';
+import { rotuloAderencia } from '@/lib/lotofacil-utils';
 import type { JogoGerado } from '@/types/lotofacil';
 
 export interface ConferenciaEntry {
@@ -119,7 +120,7 @@ export function ListaJogosSalvos({
                                   variant={jogo.score.cor === 'accent' ? 'default' : jogo.score.cor === 'destructive' ? 'destructive' : 'secondary'}
                                   className="text-[10px] px-1.5 py-0"
                                 >
-                                  {jogo.score.total}pts — {jogo.score.label}
+                                  {jogo.score.total}pts — {rotuloAderencia(jogo.score.label)}
                                 </Badge>
                               )}
                               {melhorAcerto !== null && (

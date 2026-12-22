@@ -367,7 +367,7 @@ export function Dashboard() {
                           <div className="space-y-2">
                             <div className="flex items-center gap-1.5">
                               <ThumbsUp className="w-3.5 h-3.5 text-accent" />
-                              <p className="text-xs font-semibold text-accent">Mais Prováveis</p>
+                              <p className="text-xs font-semibold text-accent">Mais bem pontuadas</p>
                             </div>
                             <div className="flex flex-wrap gap-1.5">
                               {radar.maisProvaveis.map(({ numero, score, freq, atraso, temp }) => (
@@ -390,7 +390,7 @@ export function Dashboard() {
                           <div className="space-y-2">
                             <div className="flex items-center gap-1.5">
                               <ThumbsDown className="w-3.5 h-3.5 text-destructive" />
-                              <p className="text-xs font-semibold text-destructive">Menos Prováveis</p>
+                              <p className="text-xs font-semibold text-destructive">Menos pontuadas</p>
                             </div>
                             <div className="flex flex-wrap gap-1.5">
                               {radar.menosProvaveis.map(({ numero, score, freq, atraso, temp }) => (
@@ -411,7 +411,7 @@ export function Dashboard() {
                             </div>
                           </div>
                           <p className="text-[10px] text-muted-foreground">
-                            Score individual baseado em frequência, temperatura, atraso e ciclo. Passe o mouse para detalhes.
+                            Pontuação individual baseada em frequência, temperatura, atraso e ciclo. Passe o mouse para detalhes.
                           </p>
                         </div>
                       </TooltipProvider>

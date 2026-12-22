@@ -4,6 +4,7 @@ import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
 import { cn } from '@/lib/utils';
 import type { ScoreConfianca } from '@/types/lotofacil';
+import { rotuloAderencia } from '@/lib/lotofacil-utils';
 
 interface Props {
   scoreAtual: ScoreConfianca | null;
@@ -15,7 +16,7 @@ export function ScoreConfiancaPanel({ scoreAtual }: Props) {
       <CardHeader className="pb-2">
         <CardTitle className="text-sm flex items-center gap-2">
           <Shield className="w-4 h-4 text-primary" />
-          Score de Confiança
+          Índice de Aderência
         </CardTitle>
       </CardHeader>
       <CardContent>
@@ -33,10 +34,13 @@ export function ScoreConfiancaPanel({ scoreAtual }: Props) {
               </span>
               <span className="text-muted-foreground text-sm">/100</span>
               <Badge variant={scoreAtual.cor === 'accent' ? 'default' : scoreAtual.cor === 'destructive' ? 'destructive' : 'secondary'} className="ml-2">
-                {scoreAtual.label}
+                {rotuloAderencia(scoreAtual.label)}
               </Badge>
             </div>
             <Progress value={scoreAtual.total} className="h-2" />
+            <p className="text-[10px] text-muted-foreground text-center">
+              Mede o quanto o jogo segue os filtros estatísticos escolhidos. Não indica chance de ganhar.
+            </p>
             <div className="space-y-1.5 text-xs">
               {[
                 { label: 'Filtros', value: scoreAtual.filtros, max: 25 },
@@ -60,7 +64,7 @@ export function ScoreConfiancaPanel({ scoreAtual }: Props) {
           </div>
         ) : (
           <p className="text-sm text-muted-foreground text-center py-4">
-            Gere ou selecione 15+ dezenas para ver o score
+            Gere ou selecione 15+ dezenas para ver o índice
           </p>
         )}
       </CardContent>

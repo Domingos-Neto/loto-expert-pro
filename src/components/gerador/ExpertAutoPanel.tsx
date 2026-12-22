@@ -84,7 +84,7 @@ export function ExpertAutoPanel({
               </div>
             </div>
             <div>
-              <Label className="text-[11px] text-muted-foreground">Score Confiança mín.</Label>
+              <Label className="text-[11px] text-muted-foreground">Índice de aderência mín.</Label>
               <div className="flex items-center gap-2 mt-1">
                 <Slider
                   value={[expertMinScore]}

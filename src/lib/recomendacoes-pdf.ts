@@ -119,7 +119,7 @@ export async function exportarHistoricoPDF(
 
   autoTable(pdf, {
     startY: y,
-    head: [['Concurso', 'Gerada em', 'Score', 'Dezenas', 'Acertos']],
+    head: [['Concurso', 'Gerada em', 'Índice', 'Dezenas', 'Acertos']],
     body: rows,
     theme: 'striped',
     headStyles: { fillColor: [99, 102, 241], textColor: 255, fontSize: 9 },
@@ -152,7 +152,7 @@ export async function exportarHistoricoPDF(
     pdf.setFontSize(8);
     pdf.setTextColor(150);
     pdf.text(
-      `Loto Expert Pro V12 — Página ${i}/${pageCount}`,
+      `Loto Expert Pro — Página ${i}/${pageCount}`,
       pageW / 2,
       pdf.internal.pageSize.getHeight() - 6,
       { align: 'center' },

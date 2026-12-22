@@ -1,7 +1,7 @@
 import jsPDF from 'jspdf';
 import type { JogoGerado } from '@/types/lotofacil';
 import { PRECOS_LOTOFACIL } from '@/types/lotofacil';
-import { formatCurrency } from '@/lib/lotofacil-utils';
+import { formatCurrency, rotuloAderencia } from '@/lib/lotofacil-utils';
 
 /**
  * Exporta a lista completa de jogos salvos, agrupada por data.
@@ -41,7 +41,7 @@ export function exportarJogosSalvosPDF(
     jogos.forEach((jogo, idx) => {
       if (y > 265) { doc.addPage(); y = 20; }
       const dezStr = jogo.dezenas.map(d => String(d).padStart(2, '0')).join(' - ');
-      const scoreStr = jogo.score ? `Score: ${jogo.score.total}/100 (${jogo.score.label})` : '';
+      const scoreStr = jogo.score ? `Índice: ${jogo.score.total}/100 (${rotuloAderencia(jogo.score.label)})` : '';
       const hora = new Date(jogo.timestamp).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
 
       doc.setFontSize(9);
@@ -95,7 +95,7 @@ export function exportarJogoIndividualPDF(jogo: JogoGerado): void {
   const hora = new Date(jogo.timestamp).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
   const data = new Date(jogo.timestamp).toLocaleDateString('pt-BR');
   const dezStr = jogo.dezenas.map(d => String(d).padStart(2, '0')).join(' - ');
-  const scoreStr = jogo.score ? `Score: ${jogo.score.total}/100 (${jogo.score.label})` : '';
+  const scoreStr = jogo.score ? `Índice: ${jogo.score.total}/100 (${rotuloAderencia(jogo.score.label)})` : '';
 
   doc.setFontSize(12);
   doc.setFont('helvetica', 'bold');
@@ -126,7 +126,7 @@ export function exportarJogoIndividualPDF(jogo: JogoGerado): void {
     y += 6;
     doc.setFontSize(11);
     doc.setFont('helvetica', 'bold');
-    doc.text('Detalhamento do Score:', 14, y); y += 6;
+    doc.text('Detalhamento do Índice:', 14, y); y += 6;
     doc.setFontSize(9);
     doc.setFont('helvetica', 'normal');
     doc.text(

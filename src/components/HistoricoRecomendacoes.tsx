@@ -254,7 +254,7 @@ export function HistoricoRecomendacoes() {
                             {formatDateTime(rec.timestamp)}
                           </Badge>
                           <Badge variant="outline" className="text-xs">
-                            Score {rec.score.total}%
+                            Índice {rec.score.total}%
                           </Badge>
                           {conferida ? (
                             <Badge className={`text-xs gap-1 ${acertos! >= 11 ? 'bg-accent/20 text-accent border-accent/40' : 'bg-muted/40'}`} variant="outline">

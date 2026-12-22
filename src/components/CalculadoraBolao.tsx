@@ -218,7 +218,7 @@ export function CalculadoraBolao() {
     // Rodapé
     doc.setFontSize(8);
     doc.setTextColor(128, 128, 128);
-    doc.text('Gerado por Loto Expert Pro V12 - Senior Edition', 105, 285, { align: 'center' });
+    doc.text('Gerado por Loto Expert Pro', 105, 285, { align: 'center' });
 
     // Salvar
     doc.save(`bolao_${nomeBolao.replace(/\s+/g, '_')}_${dataAtual.replace(/\//g, '-')}.pdf`);

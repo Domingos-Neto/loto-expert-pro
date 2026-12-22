@@ -20,6 +20,7 @@ import {
   calcularAcertos,
   generateId,
   formatCurrency,
+  rotuloAderencia,
 } from '@/lib/lotofacil-utils';
 import { calcularCorrelacaoPares, calcularRepeticaoStats } from '@/lib/correlation-utils';
 import { analisarVisaoHumana, VisaoHumanaCompleta } from '@/lib/human-vision-utils';
@@ -182,7 +183,7 @@ export function GeradorIA() {
     setJogoAtual([]);
 
     toast({
-      title: `Jogo salvo! Score: ${score.total}/100 (${score.label})`,
+      title: `Jogo salvo! Índice: ${score.total}/100 (${rotuloAderencia(score.label)})`,
       description: `${jogoAtual.length} dezenas salvas na lista.`,
     });
   };
@@ -340,7 +341,7 @@ export function GeradorIA() {
         setLoteProgress(100);
         toast({
           title: `${qtdLote} jogos gerados em lote!`,
-          description: `Melhor score: ${jogos[0]?.score?.total || 0}/100 (${jogos[0]?.score?.label || '-'})`,
+          description: `Maior índice: ${jogos[0]?.score?.total || 0}/100 (${rotuloAderencia(jogos[0]?.score?.label)})`,
         });
         return;
       }
