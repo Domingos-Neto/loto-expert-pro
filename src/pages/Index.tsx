@@ -13,6 +13,7 @@ import { Desdobramento } from '@/components/Desdobramento';
 import { AnaliseQuadrantes } from '@/components/AnaliseQuadrantes';
 import { HistoricoRecomendacoes } from '@/components/HistoricoRecomendacoes';
 import { Toaster } from '@/components/ui/toaster';
+import { AvisoRodape } from '@/components/AvisoRodape';
 import { Loader2 } from 'lucide-react';
 
 // Code-splitting das abas menos usadas — reduz o bundle inicial
@@ -76,7 +77,7 @@ const Index = () => {
       <Sidebar activeTab={activeTab} onTabChange={setActiveTab} />
       
       {/* Main content with top padding for mobile header */}
-      <main className="flex-1 overflow-y-auto pt-14 md:pt-0">
+      <main className="flex-1 overflow-y-auto pt-14 md:pt-0 pb-20">
         <div className="p-4 md:p-6 max-w-7xl mx-auto">
           <AnimatePresence mode="wait">
             <motion.div
@@ -95,6 +96,7 @@ const Index = () => {
       </main>
 
       <Toaster />
+      <AvisoRodape />
     </div>
   );
 };

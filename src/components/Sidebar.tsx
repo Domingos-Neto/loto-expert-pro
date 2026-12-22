@@ -45,7 +45,7 @@ interface NavItem {
 const navItems: NavItem[] = [
   { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
   { id: 'recomendacoes', label: 'Recomendações', icon: Sparkles, badge: 'NOVO' },
-  { id: 'gerador', label: 'Gerador IA', icon: Sparkles, badge: 'IA' },
+  { id: 'gerador', label: 'Gerador', icon: Sparkles, badge: 'MOTOR' },
   { id: 'analisador', label: 'Analisador', icon: Target },
   { id: 'repeticao', label: 'Padrões Repetição', icon: Repeat, badge: 'NOVO' },
   { id: 'correlacao', label: 'Correlação', icon: GitBranch, badge: 'NOVO' },

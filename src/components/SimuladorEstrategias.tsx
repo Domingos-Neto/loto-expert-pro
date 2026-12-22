@@ -203,7 +203,7 @@ export function SimuladorEstrategias() {
 
   const estrategias: { id: EstrategiaTipo; label: string; desc: string; icon: typeof Sparkles }[] = [
     { id: 'manual', label: 'Manual', desc: 'Escolha suas dezenas', icon: Target },
-    { id: 'ia', label: 'IA', desc: 'Geração inteligente', icon: Sparkles },
+    { id: 'ia', label: 'Motor', desc: 'Motor estatístico', icon: Sparkles },
     { id: 'quentes', label: 'Quentes', desc: 'Dezenas mais frequentes', icon: TrendingUp },
     { id: 'frias', label: 'Frias', desc: 'Dezenas menos frequentes', icon: History },
     { id: 'equilibrada', label: 'Equilibrada', desc: 'Mix de todas', icon: BarChart3 },

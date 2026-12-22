@@ -130,7 +130,7 @@ export function runChronologicalEngine(
     seen.add(c.concurso);
     return true;
   });
-  const names = ['Núcleo Estatístico', 'IA Correlação', 'Markov Cadeia', 'Fechamento Pro', 'Trios Fortes', 'Bayes Regularizado', 'Recozimento Simulado', 'Evolução Genética'];
+  const names = ['Núcleo Estatístico', 'Correlação Estatística', 'Markov Cadeia', 'Fechamento Pro', 'Trios Fortes', 'Bayes Regularizado', 'Recozimento Simulado', 'Evolução Genética'];
   const cache = new Map<number, { model: StatisticalModel; legacy: (index: number) => number[] }>();
   const context = (offset: number) => {
     const stored = cache.get(offset);

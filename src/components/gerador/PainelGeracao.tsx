@@ -123,7 +123,7 @@ export function PainelGeracao({
             ) : (
               <Zap className="w-4 h-4 mr-2" />
             )}
-            {modoPro ? 'Gerar Jogo PRO' : 'Gerar Jogo IA'}
+            {modoPro ? 'Gerar Jogo PRO' : 'Gerar Jogo'}
           </Button>
           <Button
             variant="outline"

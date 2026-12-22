@@ -194,7 +194,7 @@ export function validarJogo(dezenas: number[], filtros: FiltrosGeracao): boolean
   return true;
 }
 
-// Generate a smart game using AI-like logic with correlation, repetition, delay and distribution data
+// Generate a game using the statistical engine with correlation, repetition, delay and distribution data
 export function gerarJogoInteligente(
   temperatura: TemperaturaAnalise,
   filtros: FiltrosGeracao,

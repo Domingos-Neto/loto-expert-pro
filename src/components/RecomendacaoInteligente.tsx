@@ -194,7 +194,7 @@ export function RecomendacaoInteligente({ temperatura, resultados, atrasos, cicl
       setSavedId(novoJogo.id);
       toast({
         title: '✅ Jogo salvo!',
-        description: `Score ${score.total}/100 — disponível em "Gerador IA → Jogos Salvos".`,
+        description: `Score ${score.total}/100 — disponível em "Gerador → Jogos Salvos".`,
       });
     } catch (e) {
       toast({ title: 'Erro ao salvar', description: 'Não foi possível salvar o jogo.', variant: 'destructive' });

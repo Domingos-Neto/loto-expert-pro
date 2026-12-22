@@ -296,7 +296,7 @@ export function GeradorBolao() {
               ) : (
                 <Sparkles className="w-4 h-4 mr-2" />
               )}
-              Gerar Jogos IA
+              Gerar Jogos
             </Button>
 
             {/* Participants */}
@@ -390,7 +390,7 @@ export function GeradorBolao() {
               <div className="text-center py-12 text-muted-foreground">
                 <Dices className="w-12 h-12 mx-auto mb-4 opacity-30" />
                 <p>Nenhum jogo gerado</p>
-                <p className="text-sm">Configure e clique em "Gerar Jogos IA"</p>
+                <p className="text-sm">Configure e clique em "Gerar Jogos"</p>
               </div>
             ) : (
               <div className="space-y-3">
